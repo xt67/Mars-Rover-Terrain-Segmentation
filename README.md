@@ -1,6 +1,8 @@
 <h1 align="center">Mars Rover Terrain Segmentation</h1>
 <p align="center"><a href="https://mars-rover-terrain-segmentation.streamlit.app/"><b>Inspect a terrain mask ↗</b></a></p>
 
+![Mars terrain segmentation example](https://github.com/user-attachments/assets/7ea32937-23fd-47a5-a517-4e5c106dd7ac)
+
 Explore a rover image one pixel at a time. Compare the color overlay with the original scene or download the raw mask for analysis.
 
 **Terrain classes** · Soil · Bedrock · Sand · Big rock
